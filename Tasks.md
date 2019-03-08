@@ -5,6 +5,8 @@ The ongoing mission to defend the Zugdidi valley has several tasks that may be a
 **Friendly assets**: MQ-9 Reaper JTAC   
 **Event on accept**: None (persistent task)  
 
+This is a persistent task that spawns on mission start. Once the current target group has been destroyed, the current group will be despawned and a randomly selected target group will be spawned at a random point in the AO zone. The AO zone is a circle centered around the bullseye, with a radius of about 16 miles.
+
 **Possible Targets:**  
 *  **BM-21 Grad Company (Russia)**
     *  13x MLRS BM-21 Grad
